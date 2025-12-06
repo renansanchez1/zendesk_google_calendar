@@ -1,0 +1,7 @@
+google:
+  client-id: "SUA_CLIENT_ID"
+  client-secret: "SUA_CLIENT_SECRET"
+  refresh-token: "SEU_REFRESH_TOKEN"
+  calendar-id: "primary"   
+server:
+  port: 8080
